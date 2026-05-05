@@ -1,0 +1,32 @@
+{
+  "id": "e306a952-1dd3-43a7-a883-602f47e6b8f8",
+  "name": "Travel Expense Module",
+  "publisher": "Abubakar Aminu Hamza",
+  "version": "1.0.0.13",
+  "brief": "",
+  "description": "My BC project",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "1.0.0.0",
+  "application": "27.0.0.0",
+  "idRanges": [
+    {
+      "from": 50100,
+      "to": 50149
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "17.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
